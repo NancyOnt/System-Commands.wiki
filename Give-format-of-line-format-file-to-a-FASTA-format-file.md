@@ -6,16 +6,16 @@ tpr-Tpau_3748    gaccgtgcga
 
 We can use the comand **'sed'** with the option -E to add or change a element in a chain
 
-sed -E 's/^(.*)/>\1/
+>sed -E 's/^(.*)/>\1/'
 
 this means that in the start of the chain you add a '>'
 
->tpr-Tpau_3748 gaccgtgcga
+`>`tpr-Tpau_3748 gaccgtgcga
 
-Then we can change the tabulator for a enter with **tr**
+Then we can change the tabulator for a enter with **'tr'**
 
-tr "\t" "\n"
+>tr "\t" "\n"
 
->tpr-Tpau_3748
+`>`tpr-Tpau_3748
 
 gaccgtgcga 
